@@ -5,3 +5,5 @@ repo_description_lines_max: 2
 
 github_repos:
   - wbwiii/Scintillator-Analysis
+  - wbwiii/whitepages-project
+  - wbwiii/document_loader_project_llm

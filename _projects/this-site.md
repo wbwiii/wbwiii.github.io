@@ -4,6 +4,6 @@ title: This website
 description: The site you're on, including the gamma-ray mountain range on the home page.
 tools: Jekyll, JavaScript canvas
 redirect: https://github.com/wbwiii/wbwiii.github.io
-importance: 3
+importance: 5
 category: fun
 ---
