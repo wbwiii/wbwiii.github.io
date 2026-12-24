@@ -8,7 +8,7 @@ nav_order: 5
 toc:
   sidebar: left
 
-cv_pdf: example_pdf.pdf
+# cv_pdf: your_cv.pdf # put the file in assets/pdf/ and uncomment to show a download button
 
 description: >-
   I work at the intersection of machine learning, applied physics, and instrumentation,

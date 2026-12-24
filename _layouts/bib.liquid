@@ -169,6 +169,9 @@
     {% if entry.location %}
       {% capture entrytype %}{{ entrytype }}{{ ", " }}{{ entry.location }}{% endcapture %}
     {% endif -%}
+    {% if entry.type == 'article' and entry.volume and entry.pages %}
+      {% capture entrytype %}{{ entrytype }}{{ " " }}{{ entry.volume }}{{ ", " }}{{ entry.pages }}{% endcapture %}
+    {% endif %}
     {% if entry.additional_info %}
       {% capture entrytype %}{{ entrytype }}{{ entry.additional_info | markdownify | remove: '<p>' | remove: '</p>' }}{% endcapture %}
     {% endif %}

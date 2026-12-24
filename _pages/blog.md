@@ -17,6 +17,10 @@ pagination:
     after: 3 # The number of links after the current page
 ---
 
+<canvas id="dc-sunset" class="page-background" aria-hidden="true"></canvas>
+<script defer src="{{ '/assets/js/background-scene.js' | relative_url | bust_file_cache }}"></script>
+<script defer src="{{ '/assets/js/dc-sunset.js' | relative_url | bust_file_cache }}"></script>
+
 <div class="post">
 
 {% assign blog_name_size = site.blog_name | size %}
@@ -27,6 +31,7 @@ pagination:
   <div class="header-bar">
     <h1>{{ site.blog_name }}</h1>
     <h2>{{ site.blog_description }}</h2>
+    <button type="button" id="sunset-pause" class="background-pause">Pause background</button>
   </div>
   {% endif %}
 

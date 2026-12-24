@@ -1,61 +1,51 @@
 ---
-layout: about
-title: Welcome
+layout: home
+title: home
 permalink: /
-#subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+tagline: Applied scientist and engineer in the DC area. Physics by training, machine learning by day, snowboard when there's snow.
+hero_links:
+  - text: See my projects
+    url: /projects/
+  - text: Read my CV
+    url: /cv/
 
-profile:
-  align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>Leidos Engineering</p>
-    <p>Oak Ridge National Laboratory</p>
-    <p>Woodly Park, Washington D.C, 20008</p>
+spectrum_note: >-
+  That ridgeline is a simulated gamma-ray spectrum: cesium-137 and cobalt-60 as a sodium iodide
+  detector would see them. Tap the mountains to drop in a source of your own.
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+facts:
+  - label: Now
+    value: Data scientist and software engineer at Leidos
+  - label: Before
+    value: Research scientist at Oak Ridge National Laboratory, RF engineer and signals analyst at BAE Systems
+  - label: Studied
+    value: Applied physics, computer science and mathematics at Virginia Commonwealth University
+
+# Icons come from https://tabler.io/icons
+outside:
+  - icon: ti-mountain
+    name: Snowboarding
+    note: The rider up top is a self-portrait. Mostly.
+  - icon: ti-ball-american-football
+    name: Philly sports
+    note: Living in DC, still loyal.
+  - icon: ti-camera
+    name: Cameras
+    note: Usually out shooting something.
+  - icon: ti-sunset-2
+    name: Sunsets
+    note: Hence the color scheme.
+  - icon: ti-plane
+    name: Traveling
+    note: Always up for the next one.
+  - icon: ti-book
+    name: Reading
+    note: And making artsy projects.
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: false
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  limit: 3 # leave blank to include all the news in the `_news` folder
 ---
 
-<header>
-    <h1>Welcome</h1>
-  </header>
-  
-  <main>
-    <section id="about me">
-        <p> Yo! I'm an applied scientist and engineer currently based in the DC area. I studied Applied Physics, Computer Science and Mathematics at Virginia Commonwealth Univerity.
-            I love snowboarding, Philly sports, being outside, and catching sunsets. If I'm not traveling or working out, I'm probably creating some artsy projects or reading.
-            Feel free to look around and see whats up! &#129305;
-        </p>
-    </section>
-    <section id="links">
-        <ul>
-            <li><a href="{{ '/cv/'| relative_url }}">Experience &#x2622;</a></li>
-            <li><a href="{{ '/projects/' | relative_url }}">Projects &#x1f477;</a></li>
-            <li><a href="{{ '/repositories/' | relative_url }}">Repo &#x1F528;</a></li>
-            <li><a href="{{ '/links/' | relative_url }}">Links &#128279;</a></li>
-        </ul>
-    </section>
-  </main>
-  
-  <footer>
-    <div class="footer-links">
-      <a href="https://github.com/wbwiii" target="_blank">kernel</a> |
-      <a href="https://x.com/_biggwillystyle" target="_blank">Follow</a>
-    </div>
-    <div class="copyright">
-      &copy; Willie Williams III
-    </div>
-  </footer>
+Yo! I like problems where theory meets hardware, and where the software has to hold up outside the lab.
 
-
+If I'm not traveling or working out, I'm probably creating some artsy project or reading. Feel free to look around and see what's up! 🤙
