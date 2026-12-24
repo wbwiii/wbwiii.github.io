@@ -49,6 +49,9 @@ jobs:
       - name: Install Juypter
         run: python -m pip install --upgrade pip && pip install jupyter nbconvert
 
+      - name: Install ImageMagick # makes the resized images the pages ask for
+        run: sudo apt-get update && sudo apt-get install -y imagemagick
+
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5

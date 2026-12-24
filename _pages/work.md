@@ -47,7 +47,7 @@ search_exclude: true
   <footer>
     <div class="footer-links">
       <a href="https://github.com/wbwiii" target="_blank">kernel</a> |
-      <a href="mailto:youremail@example.com">Email</a> |
+      <a href="mailto:wbw3.iii@gmail.com">Email</a> |
       <a href="https://x.com/_biggwillystyle" target="_blank">Follow</a>
     </div>
     <div class="copyright">

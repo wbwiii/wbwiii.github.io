@@ -80,12 +80,12 @@
 - title: Publications
   type: time_table
   contents:
-    - year: 2025
+    - year: 2026
       items:
-        - Coauthored on Direct Cross Section Measurement of 102Pd and 102Pd for the AStrophysical p Process
+        - Coauthored <a href="https://doi.org/10.1103/mkfh-1yj9">Direct cross section measurement of ¹⁰²Pd(γ,p) and ¹⁰²Pd(γ,α) for the astrophysical p process</a>, Physical Review C 114, 015804
     - year: 2023
       items:
-        - Presented Scintillation Analysis at American Physical Society - Division of Nuclear Physics during Hawaii Conference
+        - Presented <a href="https://meetings-archive.aps.org/haw/2023/m06/6">Analysis of Na(TI) Scintillator Using Spectroscopy</a> at the APS Division of Nuclear Physics meeting in Hawaii
 
 - title: Interests
   type: nested_list

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    {% include head.liquid %}
+  </head>
+  <body class="home {% if site.navbar_fixed %}fixed-top-nav{% endif %} sticky-bottom-footer">
+    {% include header.liquid %}
+
+    <main>
+      <section class="hero">
+        <canvas id="spectrum" role="img" aria-label="Mountain range at sunset whose ridgeline is a simulated gamma-ray spectrum, with a snowboarder riding down it"></canvas>
+        <div class="hero-text wrap">
+          <h1>{{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}</h1>
+          <p>{{ page.tagline }}</p>
+          <div class="hero-links">
+            {% for link in page.hero_links %}
+              <a class="button {% if forloop.first %}button-main{% endif %}" href="{{ link.url | relative_url }}">{{ link.text }}</a>
+            {% endfor %}
+          </div>
+        </div>
+      </section>
+
+      <div class="hero-note">
+        <div class="wrap">
+          <p>{{ page.spectrum_note }}</p>
+          <div class="hero-controls">
+            <button type="button" id="spectrum-drop">Drop a source</button>
+            <button type="button" id="spectrum-pause">Pause</button>
+            <button type="button" id="spectrum-reset">Start over</button>
+          </div>
+        </div>
+      </div>
+
+      <section class="wrap about">
+        <div class="about-text">{{ content }}</div>
+        <dl class="facts">
+          {% for fact in page.facts %}
+            <div>
+              <dt>{{ fact.label }}</dt>
+              <dd>{{ fact.value }}</dd>
+            </div>
+          {% endfor %}
+        </dl>
+      </section>
+
+      <section class="wrap">
+        <h2>Things I've built</h2>
+        {% include work_list.liquid %}
+      </section>
+
+      <section class="outside">
+        <div class="wrap">
+          <h2>Outside the lab</h2>
+          <ul>
+            {% for item in page.outside %}
+              <li>
+                <i class="ti {{ item.icon }}" aria-hidden="true"></i>
+                <strong>{{ item.name }}</strong>
+                <span>{{ item.note }}</span>
+              </li>
+            {% endfor %}
+          </ul>
+        </div>
+      </section>
+
+      <section class="wrap">
+        <h2>News</h2>
+        {% include news.liquid limit=true %}
+        <p><a href="{{ '/news/' | relative_url }}">All news</a></p>
+      </section>
+
+      <section class="wrap contact">
+        <h2>Say hi</h2>
+        <div class="social">
+          <div class="contact-icons">{% include social.liquid %}</div>
+        </div>
+      </section>
+    </main>
+
+    {% include footer.liquid %}
+    {% include scripts.liquid %}
+    <script defer src="{{ '/assets/js/spectrum.js' | relative_url | bust_file_cache }}"></script>
+  </body>
+</html>

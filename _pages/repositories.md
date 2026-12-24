@@ -12,6 +12,8 @@ description: >-
 
 ---
 
+<canvas id="neural-net" class="page-background" aria-hidden="true"></canvas>
+
 {% if site.data.repositories.github_users %}
 
 ## GitHub users
@@ -50,3 +52,14 @@ description: >-
   {% endfor %}
 </div>
 {% endif %}
+
+<div class="background-note">
+  <p>Behind this page: a small neural network learning to tell two groups of points apart, training live in your browser.</p>
+  <div class="background-buttons">
+    <button type="button" id="net-again" class="background-pause">Train on new data</button>
+    <button type="button" id="net-pause" class="background-pause">Pause background</button>
+  </div>
+</div>
+
+<script defer src="{{ '/assets/js/background-scene.js' | relative_url | bust_file_cache }}"></script>
+<script defer src="{{ '/assets/js/neural-net.js' | relative_url | bust_file_cache }}"></script>
